@@ -1,3 +1,5 @@
+![Pulmonary Toolkit](https://github.com/tomdoel/pulmonarytoolkit/blob/master/Gui/PTKLogo.jpg)
+
 The Pulmonary Toolkit is a software suite for the analysis of 3D medical lung images for academic research use.
 
 **Warning: the Pulmonary Toolkit has now moved to GitHub but the links in the installation instructions have not yet been updated. Please ensure you clone the toolkit from the GitHub repository.**
