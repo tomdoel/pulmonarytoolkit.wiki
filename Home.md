@@ -1,5 +1,7 @@
 The Pulmonary Toolkit is a software suite for the analysis of 3D medical lung images for academic research use.
 
+**Warning: the Pulmonary Toolkit has now moved to GitHub but the links in the installation instructions have not yet been updated. Please ensure you clone the toolkit from the GitHub repository.**
+
 This is experimental research software and is primarily intended to support our own work. However, we are happy for you to make use of the software, and we have therefore made the source code available for free under the open-source licence (GNU-GPL3).
 
 While we are happy for you to make use of this software, please be aware that it is not designed or intended for general use and we can provide only limited support.
