@@ -28,7 +28,7 @@ This software is intended for research purposes only. It is not intended for cli
 
 PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here:
 
-[Installing the Pulmonary Toolkit](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Installing.pdf)
+[Installing the Pulmonary Toolkit](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Installing.pdf) ** WARNING - this tutorial covers using Subversion and Google Code, but PTK has now moved to GitHub and uses git **
 
 [Tutorial 1 - Loading and visualising data](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Tutorial%201.pdf)
 
@@ -62,14 +62,14 @@ To run the current alpha version you will need the following:
   * Matlab version R2010b or later
   * The Matlab Image Processing Toolbox
   * A C++ compiler
-  * a Subversion client
+  * a Git client
 
 
 ### Releases ###
 
-You can download and run the software but please be aware **the Toolkit is currently in alpha**. There is currently no stable release. We recommend you check out the latest version using Subversion and update regularly to obtain new features and bug fixes.
+You can download and run the software but please be aware **the Toolkit is currently in alpha**. There is currently no stable release. We recommend you check out the latest version using Git and update regularly to obtain new features and bug fixes.
 
-You can obtain the latest version of the code using Subversion - see the **Source** tab for more information. Subversion is a widely used version control system and free Subversion clients are available for all operating systems.
+You can obtain the latest version of the code using Git - see GitHub for more information. Git is a widely used version control system and free Git clients are available for all operating systems.
 
 Please update your subversion checkout regularly to receive new features and fixes.
 
@@ -80,7 +80,7 @@ Support is provided via the wiki. Tutorials, documentation and help will be adde
 
 If you are experiencing problems, please make sure you have the required version of Matlab and the Imaging Processing Toolbox. Please also ensure you have a suitable C++ compiler installed and set up. The Toolkit will not work correctly without these.
 
-Please update your Subversion checkout to obtain the latest bug fixes.
+Please 'pull' using your Git client to obtain the latest bug fixes.
 
 The toolkit works primarily with medical Dicom images, but there is also limited support for mhd/mha files
 
