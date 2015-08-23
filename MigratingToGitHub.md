@@ -1,4 +1,4 @@
-This page is for users who checked out the PTK codebase from Google Code and who wish to migrate their existing codebase to GitHub
+This page is for users who originally checked out the PTK codebase from Google Code and who wish to migrate their existing codebase to GitHub
 
 
 # HOW TO MIGRATE YOUR PTK CODEBASE
