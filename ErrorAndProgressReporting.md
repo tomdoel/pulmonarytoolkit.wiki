@@ -9,9 +9,9 @@ Often, it is useful or necessary for algorithms to provide feedback, such as err
 For this reason, the Toolkit provides a single, unified framework for providing feedback to the user. This includes error and warning messages, progress information (typically shown as a progress bar) and other information messages such as the location of cache files.
 
 
-## PTKReportingInterface ##
+## CoreReportingInterface ##
 
-The Toolkit uses a 'callback' mechanism. A 'reporting' object is provided to plugins and other functions, which they should use to provide all such error, warning and progress feedback. This reporting object implements the `PTKReportingInterface` interface, which provides a standard set of methods for reporting errors, warnings, messages and progress.
+The Toolkit uses a 'callback' mechanism. A 'reporting' object is provided to plugins and other functions, which they should use to provide all such error, warning and progress feedback. This reporting object implements the `CoreReportingInterface` interface ('PTKReporting` in previous versions), which provides a standard set of methods for reporting errors, warnings, messages and progress.
 
 ## Coding standards ##
 
