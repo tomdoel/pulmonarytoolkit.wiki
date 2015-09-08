@@ -24,7 +24,7 @@ Data can be imported in a variety of formats. You should import from original DI
 
 # TDViewer #
 
-TDViewer is a standalone application for visualising 3D or 2D data slice-by-slice. See the page [TDViewer](TDViewer) for more information
+PTKViewer is a standalone application for visualising 3D or 2D data slice-by-slice. See the page [TDViewer](PTKViewer) for more information
 
 
 # Running the Pulmonary Toolkit user interface #
