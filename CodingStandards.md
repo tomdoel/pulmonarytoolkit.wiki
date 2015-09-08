@@ -2,9 +2,14 @@
 
 ## Introduction ##
 
-This page describes standards and conventions which should be followed by code in the project. These standards help to make the framework stable and consistent.
+This page describes standards and conventions which should be followed by code which is to be added to the project. These standards help to make the framework stable and consistent.
 
 
+## Development ##
+
+The `dev` branch contains the latest code. This may be unstable. To add a feature or fix an issue, create a new branch from `dev`, for example `my-feature`, implement the changes and commit them to `my-feature`. Then request a pull request to the `dev` branch.
+
+The `master` branch contains the latest stable release. The project owner will pull changes from the `dev` branch to the `master` branch.
 
 ## Commenting ##
 
@@ -13,7 +18,7 @@ This page describes standards and conventions which should be followed by code i
   * A brief summary should be included at the top of each file, in Matlab help format.
   * Academic references should be included where appropriate, e.g. if the function is implementing an algorithm described in a journal paper.
   * Website links should not be included, except to the Pulmonary Toolkit project.
-  * Commented-out code should never be committed to the codebase. Commented-out code can and will be deleted at will without warning.
+  * Commented-out code should never be committed to the codebase. Commented-out code that is checked into the codebase will be deleted.
 
 
 ## Functions and Classes ##
@@ -22,7 +27,7 @@ This page describes standards and conventions which should be followed by code i
   * Data types and interfaces should be declared as classes in the Types folder.
   * General utility functions should be located in the Utilities folder. They can be single function files or grouped into static classes.
   * Image processing algorithms should be single function files and should be located in the Library folder.
-  * All classes must inherit from handle
+  * All classes must inherit from handle (and preferably CoreBaseClass), unless there is a specific reason not to - for example if you wish the classes to be passed as call-by-value
   * Class properties which contain handle objects must **never** be initialised in the Properties definition list of the class. This is due to the way Matlab initialises variables. If a handle class is instantiated in the properties list, a single instance will be created of that property object which will be applied to all instances of the class.
 
 ## Variables ##
@@ -39,9 +44,17 @@ This page describes standards and conventions which should be followed by code i
 
 Global variables must not be used.
 
+### Persistent variables ###
+
+Persistent variables should only be used in the rare cases where it is necessary to create a singleton (see below). Persistent variables may also be used to store state between sessions which relates to configuring the Matlab environment (e.g. the paths), but not for storing state related to the Pulmonary Toolkit.
+
+### Singletons ###
+
+Singletons should not be used, except where it is essential to synchronise disk-based state from multiple PTK instances. In other words, cache files stored on disk (such as files containing the database, image previews, templates, settings etc) are liable to corruption if multiple instances of PTK attempt to write to these simultaneously. Therefore these should be protected by a singleton mechanism. All other classes should not be singletons.
+
 ## Display of Messages, errors, warnings and progress ##
 
-All display of messages, warnings, errors and progress  bars should be made through TDReporting objects. Code within the framework and plugins should not write to the command window or dialogs directly.
+All display of messages, warnings, errors and progress bars should be made through CoreReporting objects. Code within the framework and plugins should not write to the command window or dialogs directly. This ensures that the framework and libraries can be run from batch scripts.
 
 
 ## Plugins ##
