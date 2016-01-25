@@ -1,5 +1,7 @@
 # Building user interfaces using PTK classes #
 
+Please note: some of the GUI-related class are now called Gem*
+
 The PTK provides a suite of classes which extend Matlab's user interface features to provide more power and functionality. The advantages offered include:
   * Modern-style tab controls
   * Scrolling panels. These can be scrolled with the mouse wheel or a side slider which automatically appears or disappears if necessary
