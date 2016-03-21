@@ -25,7 +25,9 @@ This software is intended for research purposes only. It is not intended for cli
 
 ### Online manuals ###
 
-PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here:
+PDF tutorials can be found in the Downloads folder after cloning the project, or you can download them directly here.
+
+Please note some of the information in the tutorials is out of date.
 
 [Installing the Pulmonary Toolkit](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Installing.pdf)
 
@@ -38,7 +40,6 @@ PDF tutorials can be found in the Downloads folder after checking out the projec
 [Tutorial 4 - Lobar analysis of CT data](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Tutorial%204.pdf)
 
 
-More tutorial guides will be added in the near future.
 
 
 
@@ -58,9 +59,9 @@ There are many ways of using the Toolkit, for example:
 ### Requirements ###
 
 To run the current alpha version you will need the following:
-  * Matlab version R2010b or later
+  * Matlab version R2010b or later. I recommend R2014b or later
   * The Matlab Image Processing Toolbox
-  * A C++ compiler
+  * A C++ compiler compatible with Matlab 
   * (recommended) a Git client
 
 
@@ -72,16 +73,26 @@ See the GitHub website for more information on how to obtain the source code. Wh
 
 Please pull changes regularly from the GitHub repository to receive new features and fixes.
 
+PTK has an experimental auto-update mechanism where you will be prompted to update when an update appears on the MASTER branch exists. This depends on git being correctly configured.
+
 
 ### Support ###
 
-Support is provided via the wiki. Tutorials, documentation and help will be added to this wiki in the future.
+If you have questions or problems, please check the following:
+ * You have the Matlab Image Processing Toolbox installed and licensed;
+ * You have the latest master version of PTK (update using `git pull`);
+ * You have a C++ compiler that is fully compatible with your version of Matlab;
+ * Your C++ compiler can be found and invoked by Matlab (see `mex` for details).
 
-If you are experiencing problems, please make sure you have the required version of Matlab and the Imaging Processing Toolbox. Please also ensure you have a suitable C++ compiler installed and set up. The Toolkit will not work correctly without these.
+Documentation and help:
+ * see the wiki pages on GitHub;
+ * download the tutorials;
+ * code documentation using `doc <functionname>` - many of the PTK classes and functions are documented;
+ * Issues page on GitHub.
 
-Please update your Subversion checkout to obtain the latest bug fixes.
+If you still have problems, please create a new issue on GitHub.
 
-The toolkit works primarily with medical Dicom images, but there is also limited support for mhd/mha files
+The toolkit works primarily with medical Dicom images, but there is also limited support for mhd/mha files. At the time of writing, the dev branch includes improved mha/mhd support and some untested support for other file formats such as NIFTI. 
 
 
 ### License ###
