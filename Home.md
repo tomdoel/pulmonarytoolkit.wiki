@@ -67,7 +67,7 @@ To run the current alpha version you will need the following:
 
 ### Releases ###
 
-You can download and run the software but please be aware **the Toolkit is currently in alpha**. There is currently no stable release. We recommend you check out the latest version using Git and pull regularly from the master branch to obtain new features and bug fixes.
+You can download and run the software but please be aware **the Toolkit is currently in alpha**. There is currently no stable release. We recommend you clone the latest version using Git and pull (i.e. update) regularly from the master branch to obtain new features and bug fixes.
 
 See the GitHub website for more information on how to obtain the source code. While you can download a zip file, I recommend you use Git as it is easier to obtain updates. Git clients are available for all operating systems
 
