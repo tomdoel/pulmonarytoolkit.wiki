@@ -35,3 +35,11 @@ A Plugin's Context property specifies the Context Set it uses. The possible valu
 ## 'Any' Context Set ##
 
 Now think of an algorithm for computing the volume of a lung region, or for computing the percentage of emphysema in a region. These algorithms could run on any desired region inside the lung. In this case, you can set the Context Set to `PTKContextSet.Any`, and Plugin can run over any set of Contexts you specify.
+
+## User-generated context masks ##
+
+You can use the Manual Segmentation feature (PTK version 0.7 and later) to manually create segmentations. These segmentations can have multiple labels (colours). You can use each individual labelled segmentation as a context, or you can use all the labels together as a single context.
+
+* If you create a manual segmentation called `MySeg`, then specifying `MySeg` as a context for a plugin will run the plugin for a single context which is a mask comprising all the non-zero labels in MySeg.
+* You can also specify individual labels as contexts using `MySeg.1` for label 1, `MySeg.2` for label 2, etc.
+* You can use the `GetAllContextsForManualSegmentations()` method on the PTKDataset/MimDataset class to return a cell array  of all the contexts that arise from all your labels in all your manual segmentations for this dataset. You can pass this cell array into a `GetResult()` call to run your plugin across all contexts defined by all your manual segmentations.
