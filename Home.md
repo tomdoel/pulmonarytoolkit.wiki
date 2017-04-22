@@ -1,7 +1,10 @@
 # Pulmonary Toolkit #
-version: ALPHA 0.6
+version: ALPHA 0.7
 
-Please note this version is NOT stable. But it is getting more stable :)
+Please note this version is NOT stable.
+
+[Please see release notes for version v0.7](ReleaseNotes0.7)
+
 
 ## Overview ##
 
