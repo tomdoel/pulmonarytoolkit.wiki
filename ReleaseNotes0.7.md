@@ -13,6 +13,10 @@ You can use the new `PTKUtils` class to fix some issues if you continue to encou
 
 PTK can now import files from Dicom, MetaIO (mhd/mha/raw), Nifti, Analyze and a number of other formats. Some of this support is experimental and in some cases the orientations may be incorrect. 
 
+## 3D viewer
+
+The 3D viewer is now integrated into the GUI rather than bringing up a separate window.
+
 ## Manual segmentations
 
 You can create and edit manual (user-created) segmentations. A list of manual segmentations is shown on the Segment tab. Press the + button to create a new one. Use the Correct tab to edit the segmentation using the same interactive tools that are used to correct automatic segmentations.
