@@ -14,7 +14,7 @@ You may need to set `LD_PRELOAD`, for example:
 
 # Running PTK via Matlab from the Windows Command Prompt
 
-"C:\Program Files\MATLAB\R2015b\bin\matlab.exe" -wait -nosplash -nodesktop -r "run('/PATH_TO_PTK/PulmonaryToolkit.m');"
+    "C:\Program Files\MATLAB\R2015b\bin\matlab.exe" -wait -nosplash -nodesktop -r "run('/PATH_TO_PTK/PulmonaryToolkit.m');"
 
 # Running a PTK Script in a non-interactive mode 
 
