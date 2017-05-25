@@ -1,16 +1,14 @@
 # Pulmonary Toolkit Wiki #
 
 version: ALPHA 0.7
+Please note this version is NOT stable.
 
 
 
  * [Getting Started](GettingStarted)
  * [Sample Data](SampleData)
- * [Citing](Citations)
-
-Please note this version is NOT stable.
-
-[Please see release notes for version v0.7](ReleaseNotes0.7)
+ * [Citing in publications, posters etc.](Citations)
+ * [Release notes for version v0.7](ReleaseNotes0.7)
 
 
 ## Overview ##
