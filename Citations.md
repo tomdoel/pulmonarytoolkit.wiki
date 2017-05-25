@@ -1,4 +1,6 @@
-# If you use this software for a publication, please cite the following, as appropriate
+# Citations
+
+If you use this software for a publication, please cite the following, as appropriate
 
 Lobe segmentation:
 Doel, T.; Matin, T.N.; Gleeson, F.V.; Gavaghan, D.J.; Grau, V., Pulmonary lobe segmentation from CT images using fissureness, airways, vessels and multilevel B-splines. Biomedical Imaging (ISBI), 2012 9th IEEE International Symposium on , vol., no., pp.1491-1494, 2-5 May 2012. doi: 10.1109/ISBI.2012.6235854
@@ -9,7 +11,9 @@ KS Burrowes‚ T Doel‚ M Kim‚ C Vargas‚ J Roca‚ V Grau and D Kay: A comb
 Burrowes KS, Doel T, Brightling C. Computational modeling of the obstructive lung diseases asthma and COPD. Journal of Translational Medicine. 2014;12(Suppl 2):S5. doi:10.1186/1479-5876-12-S2-S5.
 
 
-# Other algorithms used in the code
+# Other Citations
+
+Other algorithms used in the code
 
 Registration:
 Cahill, N.D., Noble, J.A., Hawkes, D.J., Ray, L.A.: Fast fluid registration with Dirichlet boundary conditions: a transform-based approach. IEEE International Symposium on Biomedical Imaging, 712-715 (2007).
