@@ -1,6 +1,6 @@
 Sample Data
 
-Here are some example datasets which are publicly available. You can download these and test them with PTK.
+Here are some example lung datasets which are publicly available. You can download these and test them with PTK.
 
 These datasets are copyright. Please do not publish or distribute these datasets without permission from the owners, unless they have a license which specifically permits their use.
 
