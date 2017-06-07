@@ -3,7 +3,7 @@
 If you use this software for a publication, please cite the following, as appropriate
 
 ### Lobe segmentation:
-Doel, T.; Matin, T.N.; Gleeson, F.V.; Gavaghan, D.J.; Grau, V., Pulmonary lobe segmentation from CT images using fissureness, airways, vessels and multilevel B-splines. Biomedical Imaging (ISBI), 2012 9th IEEE International Symposium on , vol., no., pp.1491-1494, 2-5 May 2012. doi: 10.1109/ISBI.2012.6235854
+Doel, T.; Matin, T.N.; Gleeson, F.V.; Gavaghan, D.J.; Grau, V., [Pulmonary lobe segmentation from CT images using fissureness, airways, vessels and multilevel B-splines.](http://ieeexplore.ieee.org/abstract/document/6235854/) Biomedical Imaging (ISBI), 2012 9th IEEE International Symposium on , vol., no., pp.1491-1494, 2-5 May 2012. doi: 10.1109/ISBI.2012.6235854
 
 ### Multimodal modelling ###
 
