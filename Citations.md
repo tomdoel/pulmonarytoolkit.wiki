@@ -5,6 +5,12 @@ If you use this software for a publication, please cite the following, as approp
 ### Lobe segmentation:
 Doel, T.; Matin, T.N.; Gleeson, F.V.; Gavaghan, D.J.; Grau, V., Pulmonary lobe segmentation from CT images using fissureness, airways, vessels and multilevel B-splines. Biomedical Imaging (ISBI), 2012 9th IEEE International Symposium on , vol., no., pp.1491-1494, 2-5 May 2012. doi: 10.1109/ISBI.2012.6235854
 
+### Multimodal modelling ###
+
+Tahreema N. Matin, Najib Rahman, Annabel H. Nickol, Mitchell Chen, Xiaojun Xu, Neil J. Stewart, Tom Doel, Vicente Grau, James M. Wild, and Fergus V. Gleeson. [Chronic Obstructive Pulmonary Disease: Lobar Analysis with Hyperpolarized 129Xe MR Imaging](http://pubs.rsna.org/doi/abs/10.1148/radiol.2016152299)
+Radiology 2017 282:3, 857-868 
+https://doi.org/10.1148/radiol.2016152299
+
 ### Airway, lung and lobe analysis and modelling:
 KS Burrowes‚ T Doel‚ M Kim‚ C Vargas‚ J Roca‚ V Grau and D Kay: A combined image-modelling approach assessing the impact of hyperinflation due to emphysema on regional ventilation–perfusion matching. Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization 04/2015; DOI: 10.1080/21681163.2015.1023358
 
