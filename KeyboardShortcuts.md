@@ -35,5 +35,5 @@ These are the shortcuts used when using the graphical user interface (GUI) of th
   * `Right Arrow` - Cine forward 10 slices, but stop at a slice if it contains a marker
   * `Left Arrow` - Cine back 10 slices, but stop at a slice if it contains a marker
   * `Right Arrow` - Cine forward 10 slices, but stop at a slice if it contains a marker
-  * `Page Up` - Cine to the first slice in the image containing a marker, or to the beginning of the image if the current slice contains the first marker
-  * `Page Down` - Cine to the last slice in the image containing a marker, or to the end of the image if the current slice contains the last marker
+  * `[` (_Page Up before version 0.8_)  - Cine to the first slice in the image containing a marker, or to the beginning of the image if the current slice contains the first marker
+  * `]` (_Page Down before version 0.8_) - Cine to the last slice in the image containing a marker, or to the end of the image if the current slice contains the last marker
