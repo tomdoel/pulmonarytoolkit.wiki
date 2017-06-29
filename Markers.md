@@ -15,12 +15,12 @@ The marker tab on the GUI contains controls to help you place, visualise and exp
  * Right click on a marker to bring up a menu to change the label or delete the marker
  * Use the label button to switch on or off display of coordinates for the markers in the image
 
-## Marker navigation
+## Marker navigation
  * The arrow buttons in the markers tab allow you to quickly change the currently viewed slice to find other slices which contain markers. So if you place markers only on certain slices of the image stack, you can quickly navigate between these slices.
  * The navigation depends on the orientation you are currently in.
- * The previous and next marker buttons will move forward or backwards through the image stack by a fixed number of slices, but will stop if a slice contains markers. If you want to place markers at regular intervals through your volume, this makes it easy to skip a regular number of slices before you place each marker points.
- * The nearest marker button will make you to the nearest slice containing marker points.
- * The first and last marker will take you to the first or last slice in the volume containing marker points 
+ * The previous and next marker buttons (or left and right arrow keys) will move forward or backwards through the image stack by a fixed number of slices, but will stop if a slice contains markers. If you want to place markers at regular intervals through your volume, this makes it easy to skip a regular number of slices before you place each marker points.
+ * The nearest marker button (or `space` key) will make you to the nearest slice containing marker points.
+ * The first and last marker (or `[` and `]` keys) will take you to the first or last slice in the volume containing marker points 
 
 ## Keyboard shortcuts
  * Number keys `1`, `2` etc. change the current marker label/colour
@@ -32,7 +32,7 @@ The marker tab on the GUI contains controls to help you place, visualise and exp
  * Changes are normally saved automatically
  * Right-click on a marker set to bring up a menu to delete, rename or duplicate a marker set
 
-## Using marker data
+## Using marker data
  * Use the button to export markers to an XML file. The coordinates will be Dicom coordinates for this image
  * You can call the `LoadMarkerSet` method on a `PTKDataset` object to get a structure containing the points data for the specified marker set
  * Markers are stored with dependency information, so plugins can depend on marker sets. If the marker set is changed, the plugin will be re-run.
