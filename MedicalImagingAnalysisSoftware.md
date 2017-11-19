@@ -5,6 +5,7 @@ Applications for 3D medical imaging
  * [Horos](https://www.horosproject.org)
  * [3D Slicer](https://www.slicer.org)
  * [ImageJ](https://imagej.nih.gov/ij/index.html)
+ * [OHIF Viewer](https://github.com/OHIF/Viewers) - Javascript web-based application development
  * [MeVisLab](http://www.mevislab.de)
 
 Data storage
@@ -16,4 +17,3 @@ Libraries
  * [VTK](https://www.vtk.org) - Visualisation
  * [CTK](http://www.commontk.org/index.php/Main_Page) - common toolkit for biomedical computing
  * [NiftyNet](http://niftynet.io) - neural networks for biomedical imaging
-
