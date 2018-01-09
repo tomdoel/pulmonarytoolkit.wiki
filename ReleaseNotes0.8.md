@@ -1,4 +1,4 @@
-Version 0.8 adds several features and a number of critical bug fixes. The main change to the APIs is adding support for parameter values. Other APIs have not changed so the framework changes should be invisible to most users; however if you have made any customisations you may need to be aware of changes.
+Version 0.8 adds a major new feature — support for parameters. In addition there are a number of critical bug fixes which address issues in several previous releases. The main change to the APIs is adding support for parameter values. Other APIs have not changed so the framework changes should be invisible to most users; however if you have made any customisations you may need to be aware of changes.
 
 # Upgrading
 In most cases you can just upgrade the source code from a previous version to the new version and restart ptk.
@@ -16,10 +16,6 @@ Significant chanegsPlugins can now be called with one or more parameter values. 
 ## Export to Nitfi
 
 Now supports exporting to Nifti format
-
-## Support for new file formats
-
-PTK can now import files from Dicom, MetaIO (mhd/mha/raw), Nifti, Analyze and a number of other formats. Some of this support is experimental and in some cases the orientations may be incorrect. 
 
 ## Analysis
 
