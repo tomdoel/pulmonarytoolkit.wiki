@@ -8,6 +8,7 @@ Please note this version is NOT stable.
  * [Getting Started](GettingStarted)
  * [Sample Data](SampleData)
  * [Citing in publications, posters etc.](Citations)
+ * [Release notes for version v0.8](ReleaseNotes0.8)
  * [Release notes for version v0.7](ReleaseNotes0.7)
 
 
