@@ -3,9 +3,9 @@ Version 0.8 adds several features and a number of critical bug fixes. The main c
 # Upgrading
 In most cases you can just upgrade the source code from a previous version to the new version and restart ptk.
 
-If you experience problems, first try restarting Matlab, as a number of classes have changed disk location and this can make Matlab unhappy.
+If you experience problems, first try restarting Matlab.
 
-You can use the new `PTKUtils` class to fix some issues if you continue to encounter problems; see below.
+You can use the `PTKUtils` class to fix some issues if you continue to encounter problems.
 
 # New features
 
