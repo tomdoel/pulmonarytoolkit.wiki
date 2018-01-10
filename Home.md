@@ -1,6 +1,6 @@
 # Pulmonary Toolkit Wiki #
 
-version: ALPHA 0.7
+version: ALPHA 0.8
 Please note this version is NOT stable.
 
 
