@@ -1,7 +1,7 @@
 _Added in PTK v0.6.6_
 
 PTK can be run without a Matlab license by using a compiled version of PTK.
-Please check `Code/Releases` on the GitHub page to see if there are any official pre-compiled releases of PTK. (Note: if there are no releases available, it is because PTK is not yet stable enough for a compiled release. You can compile it yourself, but be aware it is not stable).
+You can find pre-compiled versions of PTK under the GitHub [releases](https://github.com/tomdoel/pulmonarytoolkit/releases) page. You can also compile PTK yourself compile it yourself. Compiling PTK requires a Matlab license, but using the compiled version does not require a license.
 
 Running compiled version requires the following:
  * The free Matlab MCR to be installed, which MUST match the version of Matlab used to compile PTK.
@@ -13,6 +13,5 @@ If no pre-compiled versions are available, you can compile PTK yourself. If you 
 
 `PulmonaryToolkit.exe` runs the graphical user interface (GUI)
 `PulmonaryToolkitApi.exe` runs a specified PTKScript using the API. The PTKScript must be compiled into the application (see above). When running `PulmonaryToolkitApi.exe` specify the script as the first argument, and then any additional arguments that your script requires.
-
 
 
