@@ -6,5 +6,6 @@ These datasets are copyright. Please do not publish or distribute these datasets
 
 [Lola 11 grand challenge](https://lola11.grand-challenge.org) - _registration required_
 
-[OSIRIX CARCINOMIX sample data](http://www.osirix-viewer.com/resources/dicom-image-library/) - _previously available for free, but now only available to premium users_
+Note: If you wish to load Lola11 data into PTK you must first correct the metaheaders. You can [download replacement headers from here](https://github.com/tomdoel/lola11-corrected-headers)
 
+[OSIRIX CARCINOMIX sample data](http://www.osirix-viewer.com/resources/dicom-image-library/) - _previously available for free, but now only available to premium users_
