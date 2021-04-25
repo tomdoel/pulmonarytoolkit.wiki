@@ -44,7 +44,7 @@ Please note some of the information in the tutorials is out of date.
 
 [Tutorial 2 - Exporting data](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%202.pdf)
 
-[Tutorial 3 - Programming with the Pulmonary Toolkit](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Tutorial%203.pdf)
+[Tutorial 3 - Programming with the Pulmonary Toolkit](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%203.pdf)
 
 [Tutorial 4 - Lobar analysis of CT data](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%204.pdf)
 
