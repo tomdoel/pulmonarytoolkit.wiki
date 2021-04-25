@@ -42,7 +42,7 @@ Please note some of the information in the tutorials is out of date.
 
 [Tutorial 1 - Loading and visualising data](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%201.pdf)
 
-[Tutorial 2 - Exporting data](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%203.pdf)
+[Tutorial 2 - Exporting data](https://github.com/tomdoel/pulmonarytoolkit/raw/master/Documentation/PTK%20-%20Tutorial%202.pdf)
 
 [Tutorial 3 - Programming with the Pulmonary Toolkit](https://pulmonarytoolkit.googlecode.com/svn/trunk/Documentation/PTK%20-%20Tutorial%203.pdf)
 
