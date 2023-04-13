@@ -11,7 +11,7 @@ Tahreema N. Matin, Najib Rahman, Annabel H. Nickol, Mitchell Chen, Xiaojun Xu, N
 Radiology 2017 282:3, 857-868 
 https://doi.org/10.1148/radiol.2016152299
 
-### Airway, lung and lobe analysis and modelling:
+### Airway, lung and lobe analysis and modelling
 KS Burrowes‚ T Doel‚ M Kim‚ C Vargas‚ J Roca‚ V Grau and D Kay: A combined image-modelling approach assessing the impact of hyperinflation due to emphysema on regional ventilation–perfusion matching. Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization 04/2015; DOI: 10.1080/21681163.2015.1023358
 
 Burrowes KS, Doel T, Brightling C. Computational modeling of the obstructive lung diseases asthma and COPD. Journal of Translational Medicine. 2014;12(Suppl 2):S5. doi:10.1186/1479-5876-12-S2-S5.
@@ -19,6 +19,14 @@ Burrowes KS, Doel T, Brightling C. Computational modeling of the obstructive lun
 ### Pulmonary Toolkit
 
 Doel, T. [Developing Clinical Measures of Lung Function in COPD Patients Using Medical Imaging and Computational Modelling](https://ora.ox.ac.uk/objects/uuid:34bbf6fd-ea01-42a2-8e99-d1e4a3c765b7). PhD thesis. University of Oxford, 2012.
+
+## Other research projects that have used PTK
+
+Pakzad, A. et al., Quantifying morphological airway damage in idiopathic pulmonary fibrosis. European Respiratory Journal Sep 2022, 60 (suppl 66) 2547. DOI: https://doi.org/10.1183/13993003.congress-2022.2547
+
+Veiga, C. et al. Novel CT-Based Objective Imaging Biomarkers of Long-Term Radiation-Induced Lung Damage. International Journal of Radiation Oncology* Biology* Physics 2018. 102 (4), 1287-1298. DOI: https://doi.org/10.1016/j.ijrobp.2018.06.006
+
+Bragman, F. et al. Pulmonary Lobe Segmentation With Probabilistic Segmentation of the Fissures and a Groupwise Fissure Prior. IEEE Transactions on Medical Imaging 2017. Volume: 36, Issue 8, DOI: https://doi.org/10.1109/TMI.2017.2688377
 
 ## Other Citations
 
