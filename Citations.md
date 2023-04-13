@@ -16,6 +16,9 @@ KS Burrowes‚ T Doel‚ M Kim‚ C Vargas‚ J Roca‚ V Grau and D Kay: A comb
 
 Burrowes KS, Doel T, Brightling C. Computational modeling of the obstructive lung diseases asthma and COPD. Journal of Translational Medicine. 2014;12(Suppl 2):S5. doi:10.1186/1479-5876-12-S2-S5.
 
+### Pulmonary Toolkit
+
+Doel, T. [Developing Clinical Measures of Lung Function in COPD Patients Using Medical Imaging and Computational Modelling](https://ora.ox.ac.uk/objects/uuid:34bbf6fd-ea01-42a2-8e99-d1e4a3c765b7). PhD thesis. University of Oxford, 2012.
 
 ## Other Citations
 
